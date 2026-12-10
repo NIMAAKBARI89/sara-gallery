@@ -1,0 +1,1946 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#241724">
+<base href="/">
+<title>𝒮𝒶𝓇𝒶 𝒢𝒶𝓁𝓁𝑒𝓇𝓎 | گالری زیورآلات دست‌ساز</title>
+<meta name="description" content="گالری زیورآلات دست‌ساز سارا؛ جزئیاتی کوچک برای لحظه‌های خاص.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<style>
+:root{--ink:#281a2a;--plum:#493047;--rose:#e6a8bb;--pink:#f5d6df;--gold:#d8b36b;--champ:#f4dfaa;--cream:#fff8ef;--muted:#907c8b;--line:#ead9d7;--glass:rgba(255,250,247,.76)}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#241724;color:var(--ink);font-family:Vazirmatn,sans-serif}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+button:disabled{opacity:.55;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.stage{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 30%,#73506b 0,#3d2a42 42%,#211722 100%)}
+#scene{width:100%;height:100%;display:block;touch-action:pan-y}
+.stage:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(23,14,25,.45),transparent 28%,transparent 70%,rgba(23,14,25,.22)),linear-gradient(0deg,rgba(23,14,25,.55),transparent 35%,rgba(23,14,25,.2))}
+.topbar{position:fixed;z-index:10;top:18px;left:22px;right:22px;display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid #fff5;border-radius:20px;background:rgba(38,25,42,.48);backdrop-filter:blur(18px);color:#fff8f2;box-shadow:0 12px 45px #120b1730}
+.brand{font-family:'Playfair Display',serif;font-style:italic;font-size:25px;white-space:nowrap;color:#fff4dc;text-shadow:0 2px 14px #f4c77c88;background:linear-gradient(135deg,rgba(117,72,105,.96),rgba(55,35,62,.96));border:1px solid #e8c98c99;border-radius:14px;padding:8px 15px;box-shadow:inset 0 1px #ffffff30,0 5px 22px #120b1744;letter-spacing:.01em}
+.navlinks{display:flex;gap:8px;margin-right:22px}
+.navlinks button,.topaction{border:1px solid transparent;background:transparent;color:#fff4ed;padding:9px 14px;border-radius:999px;font-size:12px;transition:.25s}
+.navlinks button:hover,.topaction:hover,.navlinks button.active{border-color:#e9c78c88;background:#ffffff12}
+.topactions{margin-right:auto;display:flex;align-items:center;gap:8px}
+.adminbtn{background:linear-gradient(135deg,#f6dfad,#d5a65f)!important;color:#352238!important;border:0!important;box-shadow:0 5px 22px #e4b46a44;font-weight:700}
+.cartbtn{position:relative;font-size:18px}
+.cartcount{position:absolute;top:0;left:0;min-width:17px;height:17px;padding:0 4px;display:grid;place-items:center;border-radius:20px;background:#e9a9bb;color:#2c1b2c;font:10px 'DM Sans';font-weight:700}
+.hero{position:fixed;z-index:3;right:6vw;top:27%;max-width:510px;color:#fff7f1;pointer-events:none;text-shadow:0 4px 30px #170f22aa}
+.kicker{font:11px 'DM Sans';letter-spacing:.24em;color:#f1d8b3;text-transform:uppercase}
+.hero h1{font:500 clamp(50px,7.8vw,104px)/.94 'Playfair Display',serif;letter-spacing:-.045em;margin:15px 0 12px}
+.hero h1 em{color:#f2bdca;font-weight:500}
+.hero p{font-size:13px;line-height:1.9;color:#f8eae6;max-width:330px}
+.herofoot{display:flex;align-items:center;gap:16px;margin-top:27px;pointer-events:auto;flex-wrap:wrap}
+.goldbtn{background:linear-gradient(135deg,#f8e6b9,#d4a75d);color:#2c1c2c;border:0;border-radius:99px;padding:13px 22px;font-weight:700;font-size:12px;box-shadow:0 10px 30px #d9ad6a44;transition:.25s}
+.goldbtn:hover{transform:translateY(-3px);box-shadow:0 14px 35px #d9ad6a77}
+.ghostlink{background:transparent;border:0;border-bottom:1px solid #e6c58e;color:#fff4ee;padding:8px 0;font-size:12px;transition:.2s}
+.ghostlink:hover{color:#f8e6b9}
+.sidehint{position:fixed;z-index:4;left:28px;bottom:40px;color:#fff2e8;font:10px 'DM Sans';letter-spacing:.16em;line-height:2;opacity:.8}
+.sidehint b{display:block;color:#f2d9a8;font-size:11px}
+.gallerycontrols{position:fixed;z-index:5;left:25px;top:45%;display:grid;gap:9px}
+.round{width:44px;height:44px;border-radius:50%;border:1px solid #f6e5d077;background:#ffffff12;color:#fff;font-size:19px;backdrop-filter:blur(8px);transition:.2s}
+.round:hover{background:#e8c486;color:#2a1a2c;border-color:#e8c486}
+.scene-label{position:fixed;z-index:4;bottom:35px;right:6vw;color:#f5e4d8;font:10px 'DM Sans';letter-spacing:.2em;opacity:.75}
+.sparkle{position:fixed;z-index:2;pointer-events:none;width:4px;height:4px;border-radius:50%;background:#fff4d5;box-shadow:0 0 12px 4px #f7d8a866;animation:twinkle 3s ease-in-out infinite alternate}
+.s1{top:23%;left:18%}.s2{top:62%;left:48%;animation-delay:1s}.s3{top:18%;right:12%;animation-delay:1.8s}
+@keyframes twinkle{from{opacity:.2;transform:scale(.6)}to{opacity:1;transform:scale(1.7)}}
+.overlay{position:fixed;inset:0;z-index:30;background:rgba(26,17,29,.68);backdrop-filter:blur(16px);display:none;overflow:auto;padding:22px}
+.overlay.show{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.sheet{width:min(1180px,100%);min-height:calc(100vh - 44px);margin:auto;border-radius:28px;background:linear-gradient(145deg,#fffaf5,#f7e9e9 65%,#f7edda);box-shadow:0 35px 100px #120a1a88;overflow:hidden}
+.sheethead{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 26px;background:#fffaf2dd;backdrop-filter:blur(16px);border-bottom:1px solid #e9d8d6}
+.sheetbrand{font:italic 24px 'Playfair Display';color:#704b66}
+.close{width:39px;height:39px;border:1px solid #d9c4c6;border-radius:50%;background:#fff9f5;color:#51384e;font-size:22px;display:grid;place-items:center}
+.sheetbody{padding:34px 4.5% 55px}
+.sectioneyebrow{font:10px 'DM Sans';letter-spacing:.2em;color:#a47786}
+.sectiontitle{font:500 clamp(32px,5vw,52px) 'Playfair Display';margin:8px 0 28px;color:#422b42}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+.search{flex:1;min-width:180px;border:1px solid #e2cfd0;background:#fffaf8;border-radius:99px;padding:12px 18px}
+.filter{border:1px solid #e2cfd0;border-radius:99px;background:#fffaf8;padding:11px 15px;color:#6e5968;font-size:12px;transition:.2s}
+.filter.active{background:#f2e3df;border-color:#d8b36b;color:#422b42;font-weight:600}
+.productgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px}
+.productcard{cursor:pointer;min-width:0}
+.productvisual{position:relative;aspect-ratio:4/5;border-radius:18px;background:radial-gradient(circle at 50% 30%,#fff,#f2dfe1 65%,#ead4d0);padding:12px;overflow:hidden;box-shadow:0 10px 30px #55354c12;transition:.3s}
+.productcard:hover .productvisual{transform:translateY(-6px);box-shadow:0 18px 35px #55354c20}
+.productvisual:before{content:"";position:absolute;inset:7px;border:1px solid #d6b77c88;border-radius:13px;pointer-events:none}
+.productvisual img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 13px 12px #50324620);transition:transform .4s}
+.productcard:hover img{transform:scale(1.055)}
+.stockbadge{position:absolute;top:14px;right:14px;padding:4px 9px;border-radius:99px;background:#3a243cd9;color:#fff8ef;font-size:10px;z-index:2}
+.missing{height:100%;display:grid;place-items:center;text-align:center;color:#997f8a;font-size:12px;padding:20px}
+.productname{font-size:14px;font-weight:600;margin:13px 2px 6px;color:#49354b}
+.productmeta{display:flex;justify-content:space-between;gap:6px;color:#927f8c;font-size:11px}
+.productmeta b{color:#65445f;font-family:'DM Sans';white-space:nowrap}
+.detail-layout{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+.detailimage{min-height:450px;border-radius:22px;background:radial-gradient(circle at 50% 30%,#fff,#f0d9dd);padding:25px;display:grid;place-items:center;box-shadow:inset 0 0 0 1px #d6b77c88,0 18px 50px #50324616}
+.detailimage img{width:100%;max-height:68vh;object-fit:contain;filter:drop-shadow(0 20px 18px #50324622)}
+.detailcopy h2{font:500 clamp(32px,4vw,48px) 'Playfair Display';color:#422b42;margin:10px 0}
+.detailprice{font:600 19px 'DM Sans';color:#92633f;margin:18px 0 8px}
+.detailstock{font-size:12px;color:#73566a;margin-bottom:14px}
+.detailstock.out{color:#a4495b;font-weight:600}
+.detailcopy p{color:#826f7c;line-height:2;font-size:14px}
+.addrow{display:flex;gap:12px;align-items:center;margin-top:25px;flex-wrap:wrap}
+.qty{display:flex;border:1px solid #d9c5c6;border-radius:99px;overflow:hidden;background:#fffaf7}
+.qty button{width:38px;height:44px;border:0;background:transparent;color:#49354b}
+.qty span{min-width:28px;display:grid;place-items:center}
+.primary{border:0;border-radius:99px;padding:13px 23px;background:linear-gradient(135deg,#614260,#38243c);color:white;font-size:12px;box-shadow:0 9px 24px #3a243c30;transition:.2s}
+.primary:hover:not(:disabled){filter:brightness(1.12)}
+.adminsheet{width:min(1080px,100%)}
+.adminbody{display:grid;grid-template-columns:260px 1fr;min-height:680px}
+.adminside{padding:28px 20px;background:linear-gradient(160deg,#493047,#291c30);color:#fff2e9}
+.adminside h3{font:italic 23px 'Playfair Display';color:#f4d8a6;margin:0 0 28px}
+.adminside p{font-size:12px;line-height:2;color:#e5cdd9}
+.stat{padding:16px;margin:12px 0;border:1px solid #ffffff24;border-radius:16px;background:#ffffff0b}
+.stat b{display:block;font:600 25px 'DM Sans';color:#f4d8a6}
+.stat small{color:#ead6df}
+.adminmain{padding:28px;min-width:0}
+.cloud-auth{display:flex;gap:9px;align-items:end;flex-wrap:wrap;padding:16px;margin:0 0 18px;border:1px solid #dfc9a6;border-radius:16px;background:linear-gradient(120deg,#fff8eb,#f8e8ed)}
+.cloud-auth .field{flex:1;min-width:170px}
+.cloud-state{font-size:11px;color:#806a7a;line-height:1.8}
+.auth-error{font-size:12px;color:#a4495b;font-weight:600;width:100%}
+.admintabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.admintab{border:1px solid #dbc5c8;border-radius:99px;padding:9px 16px;background:#fffaf8;color:#65465e;font-size:12px}
+.admintab.active{background:linear-gradient(135deg,#614260,#38243c);color:#fff;border-color:transparent}
+.adminmain h2{margin:0 0 8px;font-size:22px;color:#48334a}
+.adminintro{font-size:12px;color:#947e8c;margin-bottom:22px}
+.adminform{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:20px;border:1px solid #ead8d8;border-radius:18px;background:#fffaf7}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:11px;color:#806a7a}
+.field input,.field select,.field textarea{width:100%;border:1px solid #e2d0d1;background:white;border-radius:10px;padding:11px 12px;font-size:12px;color:#49354b}
+.field textarea{min-height:75px;resize:vertical}
+.wide{grid-column:1/-1}
+.uploadbox{display:flex;align-items:center;gap:12px}
+.preview{width:58px;height:58px;object-fit:contain;border-radius:10px;background:#f2e3e1;border:1px solid #e5d1d1}
+.adminactions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.secondary{border:1px solid #dbc5c8;border-radius:99px;padding:11px 17px;color:#65465e;background:#fff9f7;font-size:12px}
+.adminlist{margin-top:24px}
+.adminrow{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 4px;border-bottom:1px solid #eddddd}
+.adminrow img{width:54px;height:58px;object-fit:contain;border-radius:9px;background:#f5e8e5}
+.adminrow strong{display:block;font-size:12px}
+.adminrow small{color:#9a8391;font-size:11px}
+.adminrow-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.adminrow button{border:1px solid #e1ccce;border-radius:99px;padding:7px 12px;background:#fffaf8;font-size:11px;color:#49354b}
+.danger{color:#a4495b!important}
+.recordcard{border:1px solid #ead8d8;border-radius:16px;background:#fffaf7;padding:16px;margin-bottom:12px}
+.recordhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.recordmeta{font-size:12px;color:#786070;line-height:1.9}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-size:11px;background:#f2e3df;color:#49354b}
+.badge.paid{background:#d7efe0;color:#1f5e3b}
+.badge.cancelled,.badge.payment_failed{background:#f9dde2;color:#8c2f44}
+.helpnote{font-size:11px;line-height:1.9;color:#9a8391;margin-top:12px}
+.formmsg{font-size:12px;line-height:1.8;padding:10px 14px;border-radius:12px;margin-top:10px}
+.formmsg.error{background:#fbe4e8;color:#8c2f44;border:1px solid #efc2cb}
+.formmsg.success{background:#e4f5ea;color:#1f5e3b;border:1px solid #b9e2c7}
+.cartpanel{position:fixed;z-index:40;inset:0;background:#1b1122a8;display:none;justify-content:flex-end;backdrop-filter:blur(7px)}
+.cartpanel.show{display:flex}
+.cartbox{width:min(460px,100%);height:100%;background:#fff7f2;padding:25px;display:flex;flex-direction:column;box-shadow:-20px 0 60px #160d1e55;overflow:hidden}
+.carthead{display:flex;justify-content:space-between;align-items:center}
+.carthead h2{font:500 27px 'Playfair Display';margin:0}
+.cartitems{overflow:auto;flex:1;margin:18px 0}
+.cartrow{display:grid;grid-template-columns:68px 1fr auto;gap:12px;padding:13px 0;border-bottom:1px solid #ead9d8;align-items:center}
+.cartrow img{width:68px;height:75px;object-fit:contain;background:#f1e2e0;border-radius:10px}
+.cartrow strong{font-size:12px;display:block}
+.cartrow small{display:block;color:#947f8d;margin-top:5px}
+.cartqty{display:flex;align-items:center;gap:8px;margin-top:8px}
+.cartqty button,.cartdel{border:1px solid #e1ccce;border-radius:99px;background:#fffaf8;color:#49354b;min-width:28px;height:28px;display:grid;place-items:center;font-size:12px}
+.cartfoot{border-top:1px solid #e4d0d0;padding-top:18px}
+.cartfoot .primary{width:100%;margin-top:15px}
+.checkoutform{display:grid;gap:11px;padding-bottom:10px}
+.aboutgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}
+.aboutcard{padding:24px;border:1px solid #ead8d8;border-radius:20px;background:#fffaf7;line-height:2;font-size:14px;color:#5c4559}
+.contactlayout{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.confirmmodal{position:fixed;inset:0;z-index:80;background:rgba(20,12,24,.7);backdrop-filter:blur(6px);display:none;place-items:center;padding:18px}
+.confirmmodal.show{display:grid}
+.confirmbox{width:min(420px,100%);background:#fffaf5;border:1px solid #e5d1d1;border-radius:22px;padding:24px;box-shadow:0 24px 60px #120a1a66}
+.confirmbox h3{margin:0 0 10px;font-size:18px;color:#422b42}
+.confirmbox p{margin:0 0 20px;font-size:13px;line-height:1.9;color:#735c6e}
+.toast{position:fixed;z-index:100;bottom:25px;left:50%;transform:translate(-50%,20px);padding:12px 20px;border-radius:99px;background:#34243a;color:white;font-size:12px;opacity:0;transition:.25s;pointer-events:none;box-shadow:0 10px 35px #0003}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none!important}
+.mobile-nav-strip{display:none}
+@media(max-width:850px){
+  .topbar{top:9px;left:9px;right:9px;padding:8px 10px;border-radius:16px}
+  .brand{font-size:19px;padding:7px 10px}
+  .navlinks{display:none}
+  .topactions{gap:4px}
+  .topaction{padding:8px 10px;font-size:11px}
+  .hero{top:auto;bottom:16%;right:7vw;left:7vw;max-width:470px}
+  .hero h1{font-size:clamp(48px,13vw,78px);margin:12px 0}
+  .hero p{font-size:12px;max-width:310px}
+  .herofoot{margin-top:15px}
+  .mobile-nav-strip{display:flex;gap:12px;margin-top:10px;pointer-events:auto}
+  .sidehint{bottom:20px;left:15px;font-size:8px}
+  .scene-label{bottom:22px;right:7vw;font-size:8px}
+  .gallerycontrols{left:10px;top:47%}
+  .round{width:38px;height:38px}
+  .productgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .sheetbody{padding:24px 18px 40px}
+  .overlay{padding:8px}
+  .sheet{min-height:calc(100vh - 16px);border-radius:19px}
+  .sheethead{padding:13px 16px}
+  .detail-layout,.aboutgrid,.contactlayout{grid-template-columns:1fr;gap:22px}
+  .detailimage{min-height:280px;max-height:42vh}
+  .detailimage img{max-height:38vh}
+  .adminbody{grid-template-columns:1fr}
+  .adminside{display:none}
+  .adminmain{padding:16px}
+  .adminform{grid-template-columns:1fr}
+  .wide{grid-column:auto}
+  .adminrow{grid-template-columns:48px minmax(0,1fr)}
+  .adminrow img{width:45px;height:50px}
+  .adminrow-actions{grid-column:1/-1;justify-content:flex-end}
+  .toolbar{gap:7px}
+  .filter{padding:9px 11px}
+}
+@media(max-height:650px) and (min-width:851px){
+  .hero{top:22%}
+  .hero h1{font-size:70px}
+  .hero p{margin:8px 0}
+  .herofoot{margin-top:12px}
+}
+</style>
+</head>
+<body>
+<div class="stage"><canvas id="scene"></canvas><span class="sparkle s1"></span><span class="sparkle s2"></span><span class="sparkle s3"></span></div>
+
+<header class="topbar">
+  <button class="brand" id="home" type="button">𝒮𝒶𝓇𝒶 𝒢𝒶𝓁𝓁𝑒𝓇𝓎</button>
+  <nav class="navlinks" aria-label="منوی اصلی">
+    <button id="navGallery" type="button">گالری سه‌بعدی</button>
+    <button id="navShop" type="button">فروشگاه</button>
+    <button id="navAbout" type="button">داستان ما</button>
+    <button id="navContact" type="button">تماس با ما</button>
+  </nav>
+  <div class="topactions">
+    <button class="topaction adminbtn" id="adminOpen" type="button">✧ پنل مدیریت</button>
+    <button class="topaction cartbtn" id="cartOpen" type="button" aria-label="سبد خرید">♡ <span class="cartcount" id="cartCount">۰</span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="kicker">THE ART OF HANDMADE · EST. WITH LOVE</div>
+  <h1>Little things.<br><em>Made with love.</em></h1>
+  <p>زیورآلات دست‌ساز؛ جزئیاتی کوچک برای لحظه‌های خاص.</p>
+  <div class="herofoot">
+    <button class="goldbtn" id="explore" type="button">ورود به مجموعه ✦</button>
+    <button class="ghostlink" id="viewAll" type="button">دیدن همه محصولات</button>
+  </div>
+  <div class="mobile-nav-strip">
+    <button class="ghostlink" id="mobileAbout" type="button">داستان ما</button>
+    <button class="ghostlink" id="mobileContact" type="button">تماس با ما</button>
+  </div>
+</section>
+
+<div class="gallerycontrols">
+  <button class="round" id="prev" type="button" aria-label="قبلی">↑</button>
+  <button class="round" id="next" type="button" aria-label="بعدی">↓</button>
+</div>
+<div class="sidehint"><b>SCROLL · DRAG · EXPLORE</b>حرکت در گالری / انتخاب قاب برای دیدن محصول</div>
+<div class="scene-label">SARA GALLERY · HANDMADE WITH LOVE</div>
+
+<section class="overlay" id="shop" aria-label="فروشگاه">
+  <div class="sheet">
+    <div class="sheethead">
+      <span class="sheetbrand">Sara Gallery · The Collection</span>
+      <button class="close" id="shopClose" type="button" aria-label="بستن">×</button>
+    </div>
+    <div class="sheetbody">
+      <div class="sectioneyebrow">HANDMADE COLLECTION / 2026</div>
+      <h2 class="sectiontitle">زیبایی‌های کوچک، برای لحظه‌های خاص</h2>
+      <div class="toolbar">
+        <input class="search" id="search" type="search" placeholder="جست‌وجوی محصول..." aria-label="جست‌وجوی محصول">
+        <button class="filter active" data-filter="همه" type="button">همه محصولات</button>
+        <button class="filter" data-filter="گردنبند" type="button">گردنبند</button>
+        <button class="filter" data-filter="دستبند" type="button">دستبند</button>
+        <button class="filter" data-filter="گوشواره" type="button">گوشواره</button>
+        <button class="filter" data-filter="سرکلیدی" type="button">سرکلیدی</button>
+        <button class="filter" data-filter="آویز" type="button">آویز</button>
+      </div>
+      <div class="productgrid" id="productGrid"></div>
+    </div>
+  </div>
+</section>
+
+<section class="overlay" id="detail" aria-label="جزئیات محصول">
+  <div class="sheet">
+    <div class="sheethead">
+      <button class="secondary" id="detailBack" type="button">← بازگشت به مجموعه</button>
+      <span class="sheetbrand">Sara Gallery</span>
+      <button class="close" id="detailClose" type="button" aria-label="بستن">×</button>
+    </div>
+    <div class="sheetbody">
+      <div class="detail-layout">
+        <div class="detailimage" id="detailImage"></div>
+        <div class="detailcopy">
+          <div class="sectioneyebrow">HANDMADE · SARA GALLERY</div>
+          <h2 id="detailName"></h2>
+          <div class="detailprice" id="detailPrice"></div>
+          <div class="detailstock" id="detailStock"></div>
+          <p id="detailDesc">ساخته‌شده با دقت و ظرافت، برای اضافه کردن یک جزئیات دوست‌داشتنی به استایل روزمره.</p>
+          <div class="addrow">
+            <div class="qty">
+              <button id="qtyMinus" type="button" aria-label="کاهش تعداد">−</button>
+              <span id="qty">۱</span>
+              <button id="qtyPlus" type="button" aria-label="افزایش تعداد">+</button>
+            </div>
+            <button class="primary" id="addCart" type="button">افزودن به سبد خرید ♡</button>
+          </div>
+          <p class="helpnote">قیمت‌ها به تومان هستند. ثبت سفارش در همین گالری انجام می‌شود.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="overlay" id="about" aria-label="داستان ما">
+  <div class="sheet">
+    <div class="sheethead">
+      <span class="sheetbrand">Sara Gallery · Our Story</span>
+      <button class="close" id="aboutClose" type="button" aria-label="بستن">×</button>
+    </div>
+    <div class="sheetbody">
+      <div class="sectioneyebrow">THE ART OF HANDMADE</div>
+      <h2 class="sectiontitle">داستان گالری سارا</h2>
+      <div class="aboutgrid">
+        <div class="aboutcard">
+          <p>در <strong>Sara Gallery</strong> هر قطعه با حوصله، ظرافت و عشق به جزئیات کوچک ساخته می‌شود؛ از مهره‌های کریستالی و شکوفه‌های رنگارنگ تا آویزها و سرکلیدی‌های فانتزی که استایل روزمره را شخصی‌تر و گرم‌تر می‌کنند.</p>
+          <p>تمامی زیورآلات در تیراژ محدود و به‌صورت دست‌ساز آماده می‌شوند تا هر هدیه یا انتخاب، حس یک اثر منحصربه‌فرد را همراه خود داشته باشد.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+            <button class="primary" id="aboutToShop" type="button">مشاهده مجموعه محصولات</button>
+            <button class="secondary" id="aboutToContact" type="button">ارتباط با ما</button>
+          </div>
+        </div>
+        <div class="aboutcard">
+          <div class="sectioneyebrow" style="margin-bottom:10px">HANDMADE PROMISE</div>
+          <p>• ساخته‌شده با دست و کنترل کیفیت تک‌تک جزئیات</p>
+          <p>• بسته‌بندی زیبا و مناسب هدیه</p>
+          <p>• امکان ثبت سفارش آنلاین و پیگیری وضعیت سفارش</p>
+          <p>• پشتیبانی مستقیم از طریق فرم تماس گالری</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="overlay" id="contact" aria-label="تماس با ما">
+  <div class="sheet">
+    <div class="sheethead">
+      <span class="sheetbrand">Sara Gallery · Contact</span>
+      <button class="close" id="contactClose" type="button" aria-label="بستن">×</button>
+    </div>
+    <div class="sheetbody">
+      <div class="sectioneyebrow">GET IN TOUCH</div>
+      <h2 class="sectiontitle">تماس با گالری سارا</h2>
+      <div class="contactlayout">
+        <form class="adminform" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">نام و نام خانوادگی *</label>
+            <input id="cName" required maxlength="120" placeholder="مثلاً سارا محمدی">
+          </div>
+          <div class="field">
+            <label for="cContact">ایمیل یا شماره تماس *</label>
+            <input id="cContact" required maxlength="150" placeholder="0912... یا email@example.com">
+          </div>
+          <div class="field wide">
+            <label for="cSubject">موضوع (اختیاری)</label>
+            <input id="cSubject" maxlength="150" placeholder="سفارش اختصاصی، پیگیری سفارش و...">
+          </div>
+          <div class="field wide">
+            <label for="cMessage">متن پیام *</label>
+            <textarea id="cMessage" required maxlength="2000" placeholder="پیام خود را اینجا بنویس..."></textarea>
+          </div>
+          <div class="wide">
+            <button class="primary" type="submit" id="contactSubmit">ارسال پیام ✦</button>
+            <div id="contactFeedback" class="formmsg hidden" role="status"></div>
+          </div>
+        </form>
+        <div class="aboutcard">
+          <div class="sectioneyebrow" style="margin-bottom:10px">STUDIO SUPPORT</div>
+          <p>برای پرسش درباره ابعاد، رنگ‌بندی، سفارش‌های هدیه یا پیگیری سفارش ثبت‌شده، از فرم روبه‌رو پیام بفرست.</p>
+          <p>تمامی پیام‌ها مستقیماً در پنل مدیریت گالری ثبت و بررسی می‌شوند.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="overlay" id="admin" aria-label="پنل مدیریت">
+  <div class="sheet adminsheet">
+    <div class="sheethead">
+      <span class="sheetbrand">Sara Gallery · Studio</span>
+      <button class="close" id="adminClose" type="button" aria-label="بستن">×</button>
+    </div>
+    <div class="adminbody">
+      <aside class="adminside">
+        <h3>Studio Manager</h3>
+        <p>فضای مدیریت فروشگاه سارا. محصولات، تصویرها، سفارش‌ها و پیام‌ها را از همین‌جا کنترل کن.</p>
+        <div class="stat"><b id="statProducts">۱۰</b><small>محصول در فروشگاه</small></div>
+        <div class="stat"><b id="statImages">۹</b><small>محصول دارای تصویر</small></div>
+        <div class="stat"><b id="statOrders">۰</b><small>سفارش ثبت‌شده</small></div>
+      </aside>
+      <main class="adminmain">
+        <h2>پنل مدیریت گالری</h2>
+
+        <form class="cloud-auth" id="adminAuthForm" novalidate>
+          <div class="field" id="emailFieldWrap">
+            <label for="adminEmail">ایمیل مدیر</label>
+            <input id="adminEmail" type="email" autocomplete="username" placeholder="admin@example.com">
+          </div>
+          <div class="field" id="passwordFieldWrap">
+            <label for="adminPassword">رمز عبور</label>
+            <input id="adminPassword" type="password" autocomplete="current-password" placeholder="رمز عبور حساب مدیر">
+          </div>
+          <div class="field hidden" id="confirmPasswordWrap">
+            <label for="adminPasswordConfirm">تکرار رمز عبور (حداقل ۸ کاراکتر)</label>
+            <input id="adminPasswordConfirm" type="password" autocomplete="new-password" placeholder="تکرار رمز عبور">
+          </div>
+          <button class="primary" id="adminLogin" type="submit">ورود مدیر</button>
+          <button class="primary hidden" id="adminSetupBtn" type="submit">ایجاد حساب مدیر و ورود</button>
+          <button class="secondary hidden" id="adminLogout" type="button">خروج</button>
+          <div class="cloud-state wide" id="cloudStatus">در حال بررسی وضعیت نشست مدیر...</div>
+          <div class="auth-error hidden" id="authError" role="alert"></div>
+        </form>
+
+        <div id="adminTools" class="hidden">
+          <div class="admintabs" role="tablist">
+            <button class="admintab active" data-tab="products" type="button">محصولات</button>
+            <button class="admintab" data-tab="orders" type="button">سفارش‌ها</button>
+            <button class="admintab" data-tab="messages" type="button">پیام‌ها</button>
+          </div>
+
+          <div id="tabProducts">
+            <div class="adminintro">محصول جدید اضافه کن، اطلاعات، موجودی و قیمت را ویرایش کن یا تصویر اصلی را بارگذاری کن.</div>
+            <form class="adminform" id="productForm" novalidate>
+              <div class="field"><label for="pName">نام محصول</label><input id="pName" required placeholder="مثلاً گردنبند مرواریدی"></div>
+              <div class="field"><label for="pPrice">قیمت (تومان)</label><input id="pPrice" type="number" min="0" required placeholder="۱۳۷۰۰۰"></div>
+              <div class="field"><label for="pCategory">دسته‌بندی</label>
+                <select id="pCategory">
+                  <option value="گردنبند">گردنبند</option>
+                  <option value="دستبند">دستبند</option>
+                  <option value="گوشواره">گوشواره</option>
+                  <option value="سرکلیدی">سرکلیدی</option>
+                  <option value="آویز">آویز</option>
+                  <option value="سایر">سایر</option>
+                </select>
+              </div>
+              <div class="field"><label for="pStock">موجودی انبار</label><input id="pStock" type="number" min="0" value="10" required></div>
+              <div class="field wide"><label for="pImage">تصویر محصول</label>
+                <div class="uploadbox">
+                  <input id="pImage" type="file" accept="image/jpeg,image/png,image/webp">
+                  <img class="preview hidden" id="preview" alt="پیش‌نمایش">
+                </div>
+              </div>
+              <div class="field wide"><label for="pDesc">توضیحات کوتاه</label><textarea id="pDesc" placeholder="توضیحات محصول (اختیاری)"></textarea></div>
+              <div class="adminactions wide">
+                <button class="primary" type="submit" id="saveProduct">＋ ذخیره محصول</button>
+                <button class="secondary hidden" type="button" id="cancelEdit">لغو ویرایش</button>
+              </div>
+              <div id="productFormFeedback" class="formmsg hidden wide" role="alert"></div>
+            </form>
+            <div class="adminlist" id="adminList"></div>
+          </div>
+
+          <div id="tabOrders" class="hidden">
+            <div class="adminintro">فهرست سفارش‌های ثبت‌شده مشتریان و وضعیت پرداخت / ارسال.</div>
+            <div id="adminOrdersList"></div>
+          </div>
+
+          <div id="tabMessages" class="hidden">
+            <div class="adminintro">پیام‌های ارسال‌شده از فرم تماس با ما.</div>
+            <div id="adminMessagesList"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</section>
+
+<aside class="cartpanel" id="cart" aria-label="سبد خرید">
+  <div class="cartbox">
+    <div class="carthead">
+      <h2 id="cartTitle">سبد خرید ♡</h2>
+      <button class="close" id="cartClose" type="button" aria-label="بستن">×</button>
+    </div>
+
+    <div id="cartView" style="display:flex;flex-direction:column;flex:1;min-height:0">
+      <div class="cartitems" id="cartItems"></div>
+      <div class="cartfoot">
+        <div style="display:flex;justify-content:space-between"><span>جمع کل</span><strong id="subtotal">۰ تومان</strong></div>
+        <button class="primary" id="checkout" type="button">ادامه سفارش</button>
+        <p class="helpnote">پرداخت آنلاین پس از ثبت اطلاعات ارسال از طریق درگاه امن زرین‌پال انجام می‌شود.</p>
+      </div>
+    </div>
+
+    <div id="checkoutView" class="hidden" style="display:flex;flex-direction:column;flex:1;min-height:0;overflow:auto;margin-top:14px">
+      <form class="checkoutform" id="checkoutForm" novalidate>
+        <div class="field"><label for="oName">نام و نام خانوادگی *</label><input id="oName" required placeholder="نام کامل تحویل‌گیرنده"></div>
+        <div class="field"><label for="oPhone">شماره موبایل *</label><input id="oPhone" required inputmode="tel" placeholder="09123456789"></div>
+        <div class="field"><label for="oEmail">ایمیل (اختیاری)</label><input id="oEmail" type="email" placeholder="name@example.com"></div>
+        <div class="field"><label for="oPostal">کد پستی (اختیاری، ۱۰ رقم)</label><input id="oPostal" inputmode="numeric" maxlength="10" placeholder="1234567890"></div>
+        <div class="field"><label for="oAddress">آدرس دقیق ارسال *</label><textarea id="oAddress" required placeholder="استان، شهر، خیابان، پلاک، واحد"></textarea></div>
+        <div class="field"><label for="oNotes">توضیحات سفارش (اختیاری)</label><input id="oNotes" placeholder="بسته‌بندی کادویی و..."></div>
+        <div id="checkoutSummary" class="recordcard" style="margin:6px 0 0"></div>
+        <div id="checkoutFeedback" class="formmsg hidden" role="alert"></div>
+        <div class="adminactions" style="margin-top:6px">
+          <button class="primary" type="submit" id="placeOrderBtn" style="flex:1">ثبت سفارش و پرداخت</button>
+          <button class="secondary" type="button" id="backToCartBtn">بازگشت</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="orderReceiptView" class="hidden" style="overflow:auto;margin-top:16px"></div>
+  </div>
+</aside>
+
+<div class="confirmmodal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="confirmbox">
+    <h3 id="confirmTitle">تأیید حذف</h3>
+    <p id="confirmBody">آیا از انجام این عملیات مطمئن هستی؟</p>
+    <div class="adminactions">
+      <button class="primary" id="confirmYes" type="button">تأیید</button>
+      <button class="secondary" id="confirmNo" type="button">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module">
+import * as THREE from 'three';
+
+const $ = (id) => document.getElementById(id);
+const CART_STORAGE_KEY = 'sara_gallery_cart_v1';
+
+const fmt = (n) => new Intl.NumberFormat('fa-IR').format(Number(n) || 0) + ' تومان';
+const fmtNum = (n) => new Intl.NumberFormat('fa-IR').format(Number(n) || 0);
+
+function el(tag, attrs = {}, children = []) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v === undefined || v === null) continue;
+    if (k === 'className') node.className = v;
+    else if (k === 'textContent') node.textContent = v;
+    else if (k.startsWith('data-')) node.setAttribute(k, String(v));
+    else node.setAttribute(k, String(v));
+  }
+  for (const child of Array.isArray(children) ? children : [children]) {
+    if (child === null || child === undefined) continue;
+    node.appendChild(typeof child === 'string' ? document.createTextNode(child) : child);
+  }
+  return node;
+}
+
+function safeImageUrl(url) {
+  if (!url || typeof url !== 'string') return null;
+  const s = url.trim();
+  if (!s) return null;
+  if (s.startsWith('assets/')) return '/' + s;
+  if (s.startsWith('/assets/') || s.startsWith('/uploads/')) return s;
+  try {
+    const parsed = new URL(s, window.location.origin);
+    if (parsed.protocol === 'https:' || parsed.protocol === 'http:') return parsed.href;
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+async function apiFetch(url, options = {}) {
+  const headers = new Headers(options.headers || {});
+  headers.set('X-Requested-With', 'SaraGallery');
+  if (options.body && !(options.body instanceof FormData) && !headers.has('Content-Type')) {
+    headers.set('Content-Type', 'application/json');
+  }
+  const res = await fetch(url, {
+    ...options,
+    credentials: 'same-origin',
+    headers,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const err = new Error(data.error || `خطای سرور (${res.status})`);
+    err.status = res.status;
+    err.data = data;
+    throw err;
+  }
+  return data;
+}
+
+const toast = (msg) => {
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => t.classList.remove('show'), 2600);
+};
+
+let products = [];
+let cartItems = [];
+let selected = null;
+let qty = 1;
+let editing = null;
+let activeFilter = 'همه';
+let pendingUploadDataUrl = null;
+let authState = { authenticated: false, email: null, needsSetup: false, authMode: 'local_account' };
+let adminOrders = [];
+let adminMessages = [];
+
+// --- Cart Persistence ---
+function loadCartFromStorage() {
+  try {
+    const raw = localStorage.getItem(CART_STORAGE_KEY);
+    const parsed = JSON.parse(raw || '[]');
+    if (Array.isArray(parsed)) {
+      cartItems = parsed
+        .filter((x) => Number.isInteger(x?.id) && Number.isInteger(x?.qty) && x.qty > 0)
+        .map((x) => ({ id: x.id, qty: Math.min(50, x.qty) }));
+    }
+  } catch {
+    cartItems = [];
+  }
+}
+
+function persistCart() {
+  try {
+    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cartItems));
+  } catch {}
+}
+
+function reconcileCartWithProducts() {
+  if (!products.length) return;
+  const byId = new Map(products.map((p) => [p.id, p]));
+  cartItems = cartItems
+    .map((item) => {
+      const prod = byId.get(item.id);
+      if (!prod || prod.stock <= 0) return null;
+      return { id: item.id, qty: Math.min(item.qty, prod.stock) };
+    })
+    .filter(Boolean);
+  persistCart();
+}
+
+// --- Confirm Modal (no native confirm) ---
+let confirmResolve = null;
+function askConfirm(title, message) {
+  $('confirmTitle').textContent = title;
+  $('confirmBody').textContent = message;
+  $('confirmModal').classList.add('show');
+  return new Promise((resolve) => {
+    confirmResolve = resolve;
+  });
+}
+$('confirmYes').onclick = () => {
+  $('confirmModal').classList.remove('show');
+  if (confirmResolve) confirmResolve(true);
+  confirmResolve = null;
+};
+$('confirmNo').onclick = () => {
+  $('confirmModal').classList.remove('show');
+  if (confirmResolve) confirmResolve(false);
+  confirmResolve = null;
+};
+
+// --- Image Element Builder (XSS-safe + fallback) ---
+function createVisualNode(product, className = '') {
+  const url = safeImageUrl(product.image_url);
+  if (!url) {
+    return el('div', { className: 'missing' }, [
+      document.createTextNode('عکس محصول هنوز بارگذاری نشده'),
+      el('br'),
+      el('small', { textContent: 'از پنل مدیریت اضافه کن' }),
+    ]);
+  }
+  const img = el('img', {
+    className,
+    src: url,
+    alt: product.name,
+    loading: 'lazy',
+  });
+  img.addEventListener('error', () => {
+    const parent = img.parentElement;
+    if (!parent) return;
+    parent.replaceChildren(
+      el('div', { className: 'missing' }, [
+        document.createTextNode('تصویر قابل نمایش نیست'),
+      ])
+    );
+  });
+  return img;
+}
+
+// --- Overlays & SPA Routing ---
+const OVERLAY_IDS = ['shop', 'detail', 'about', 'contact', 'admin'];
+function hideAllOverlays() {
+  for (const id of OVERLAY_IDS) $(id).classList.remove('show');
+  document.querySelectorAll('.navlinks button').forEach((b) => b.classList.remove('active'));
+}
+
+function setRoute(path, { replace = false } = {}) {
+  const target = path || '/';
+  if (window.location.pathname !== target || window.location.search) {
+    const fn = replace ? 'replaceState' : 'pushState';
+    window.history[fn]({}, '', target);
+  }
+}
+
+function showOverlay(id, routePath, navBtnId = null, routeOpts = {}) {
+  hideAllOverlays();
+  $(id).classList.add('show');
+  if (navBtnId && $(navBtnId)) $(navBtnId).classList.add('active');
+  if (routePath) setRoute(routePath, routeOpts);
+}
+
+function closeToHome(routeOpts = {}) {
+  hideAllOverlays();
+  if ($('navGallery')) $('navGallery').classList.add('active');
+  setRoute('/', routeOpts);
+}
+
+async function applyRouteFromLocation() {
+  const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+  const params = new URLSearchParams(window.location.search);
+
+  if (pathname === '/shop') {
+    showOverlay('shop', null, 'navShop');
+    renderShop();
+  } else if (pathname.startsWith('/product/')) {
+    const pid = Number(pathname.split('/')[2]);
+    if (Number.isInteger(pid) && pid > 0) {
+      await openDetail(pid, { pushRoute: false });
+    } else {
+      showOverlay('shop', '/shop', 'navShop', { replace: true });
+      renderShop();
+    }
+  } else if (pathname === '/about') {
+    showOverlay('about', null, 'navAbout');
+  } else if (pathname === '/contact') {
+    showOverlay('contact', null, 'navContact');
+  } else if (pathname === '/admin') {
+    showOverlay('admin', null);
+    await refreshAdminState();
+  } else {
+    hideAllOverlays();
+    if ($('navGallery')) $('navGallery').classList.add('active');
+  }
+
+  const paymentStatus = params.get('payment');
+  const orderCode = params.get('order');
+  if (paymentStatus && orderCode) {
+    await handlePaymentReturn(paymentStatus, orderCode);
+    window.history.replaceState({}, '', pathname);
+  }
+}
+
+window.addEventListener('popstate', () => {
+  applyRouteFromLocation();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    if ($('confirmModal').classList.contains('show')) {
+      $('confirmNo').click();
+      return;
+    }
+    if ($('cart').classList.contains('show')) {
+      $('cart').classList.remove('show');
+      return;
+    }
+    if ($('detail').classList.contains('show')) {
+      openShop();
+      return;
+    }
+    if (OVERLAY_IDS.some((id) => $(id).classList.contains('show'))) {
+      closeToHome();
+    }
+  }
+});
+
+// --- Data Loading ---
+async function loadProducts() {
+  try {
+    const data = await apiFetch('/api/products');
+    if (Array.isArray(data.products)) {
+      products = data.products;
+      reconcileCartWithProducts();
+    }
+  } catch (err) {
+    toast('خطا در دریافت محصولات از سرور: ' + err.message);
+  }
+}
+
+// --- Shop & Product Detail ---
+function renderShop() {
+  const q = $('search').value.trim().toLowerCase();
+  const list = products.filter(
+    (p) =>
+      (activeFilter === 'همه' || p.category === activeFilter) &&
+      (p.name.toLowerCase().includes(q) || (p.description || '').toLowerCase().includes(q))
+  );
+
+  const grid = $('productGrid');
+  grid.replaceChildren();
+  if (list.length === 0) {
+    grid.appendChild(el('p', { textContent: 'محصولی با این مشخصات پیدا نشد.' }));
+    return;
+  }
+
+  for (const p of list) {
+    const visualChildren = [createVisualNode(p)];
+    if (p.stock <= 0) {
+      visualChildren.push(el('span', { className: 'stockbadge', textContent: 'ناموجود' }));
+    }
+    const card = el(
+      'article',
+      { className: 'productcard', 'data-id': p.id, tabindex: '0', role: 'button' },
+      [
+        el('div', { className: 'productvisual' }, visualChildren),
+        el('div', { className: 'productname', textContent: p.name }),
+        el('div', { className: 'productmeta' }, [
+          el('span', { textContent: p.category }),
+          el('b', { textContent: fmt(p.price) }),
+        ]),
+      ]
+    );
+    card.addEventListener('click', () => openDetail(p.id));
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openDetail(p.id);
+      }
+    });
+    grid.appendChild(card);
+  }
+}
+
+function openShop(pushRoute = true) {
+  showOverlay('shop', pushRoute ? '/shop' : null, 'navShop');
+  renderShop();
+}
+
+async function openDetail(id, { pushRoute = true } = {}) {
+  let prod = products.find((p) => p.id === id);
+  if (!prod) {
+    try {
+      const res = await apiFetch(`/api/products/${id}`);
+      prod = res.product;
+    } catch {
+      toast('محصول مورد نظر پیدا نشد.');
+      openShop();
+      return;
+    }
+  }
+  selected = prod;
+  qty = 1;
+  $('qty').textContent = fmtNum(1);
+  $('detailName').textContent = prod.name;
+  $('detailPrice').textContent = fmt(prod.price);
+  $('detailDesc').textContent = prod.description || 'زیورآلات دست‌ساز با جزئیات ظریف و طراحی منحصربه‌فرد.';
+
+  const stockEl = $('detailStock');
+  const addBtn = $('addCart');
+  if (prod.stock > 0) {
+    stockEl.textContent = `موجود در گالری: ${fmtNum(prod.stock)} عدد`;
+    stockEl.classList.remove('out');
+    addBtn.disabled = false;
+    addBtn.textContent = 'افزودن به سبد خرید ♡';
+  } else {
+    stockEl.textContent = 'این محصول در حال حاضر ناموجود است';
+    stockEl.classList.add('out');
+    addBtn.disabled = true;
+    addBtn.textContent = 'ناموجود';
+  }
+
+  const imgBox = $('detailImage');
+  imgBox.replaceChildren(createVisualNode(prod));
+  showOverlay('detail', pushRoute ? `/product/${prod.id}` : null, 'navShop');
+}
+
+$('viewAll').onclick = () => openShop();
+$('explore').onclick = () => openShop();
+$('navShop').onclick = () => openShop();
+$('navGallery').onclick = () => closeToHome();
+$('home').onclick = () => closeToHome();
+$('shopClose').onclick = () => closeToHome();
+$('detailClose').onclick = () => openShop();
+$('detailBack').onclick = () => openShop();
+$('navAbout').onclick = () => showOverlay('about', '/about', 'navAbout');
+$('mobileAbout').onclick = () => showOverlay('about', '/about', 'navAbout');
+$('aboutClose').onclick = () => closeToHome();
+$('aboutToShop').onclick = () => openShop();
+$('aboutToContact').onclick = () => showOverlay('contact', '/contact', 'navContact');
+$('navContact').onclick = () => showOverlay('contact', '/contact', 'navContact');
+$('mobileContact').onclick = () => showOverlay('contact', '/contact', 'navContact');
+$('contactClose').onclick = () => closeToHome();
+
+$('search').oninput = renderShop;
+document.querySelectorAll('[data-filter]').forEach((b) => {
+  b.addEventListener('click', () => {
+    activeFilter = b.dataset.filter;
+    document.querySelectorAll('[data-filter]').forEach((x) => x.classList.toggle('active', x === b));
+    renderShop();
+  });
+});
+
+$('qtyMinus').onclick = () => {
+  qty = Math.max(1, qty - 1);
+  $('qty').textContent = fmtNum(qty);
+};
+$('qtyPlus').onclick = () => {
+  const maxAllowed = selected ? Math.max(1, Math.min(20, selected.stock)) : 9;
+  qty = Math.min(maxAllowed, qty + 1);
+  $('qty').textContent = fmtNum(qty);
+};
+
+$('addCart').onclick = () => {
+  if (!selected) return;
+  if (selected.stock <= 0) {
+    toast('این محصول در حال حاضر ناموجود است.');
+    return;
+  }
+  const existing = cartItems.find((x) => x.id === selected.id);
+  const currentQty = existing ? existing.qty : 0;
+  if (currentQty + qty > selected.stock) {
+    toast(`حداکثر موجودی قابل سفارش برای این محصول ${fmtNum(selected.stock)} عدد است.`);
+    return;
+  }
+  if (existing) existing.qty += qty;
+  else cartItems.push({ id: selected.id, qty });
+  persistCart();
+  renderCart();
+  showCartView('cart');
+  $('cart').classList.add('show');
+  toast('به سبد خرید اضافه شد');
+};
+
+// --- Shopping Cart & Checkout ---
+function showCartView(mode) {
+  $('cartView').classList.toggle('hidden', mode !== 'cart');
+  $('checkoutView').classList.toggle('hidden', mode !== 'checkout');
+  $('orderReceiptView').classList.toggle('hidden', mode !== 'receipt');
+  if (mode === 'cart') $('cartTitle').textContent = 'سبد خرید ♡';
+  else if (mode === 'checkout') $('cartTitle').textContent = 'تکمیل سفارش';
+  else $('cartTitle').textContent = 'وضعیت سفارش';
+}
+
+function renderCart() {
+  reconcileCartWithProducts();
+  let total = 0;
+  let count = 0;
+  const box = $('cartItems');
+  box.replaceChildren();
+
+  if (cartItems.length === 0) {
+    box.appendChild(
+      el('p', {
+        textContent: 'سبد خریدت هنوز خالی است ♡',
+        style: 'text-align:center;color:#9a8491;margin-top:70px',
+      })
+    );
+  } else {
+    for (const item of cartItems) {
+      const p = products.find((prod) => prod.id === item.id);
+      if (!p) continue;
+      total += p.price * item.qty;
+      count += item.qty;
+
+      const thumbUrl = safeImageUrl(p.image_url);
+      const thumbNode = thumbUrl ? el('img', { src: thumbUrl, alt: p.name }) : el('span', { textContent: '◇' });
+
+      const decBtn = el('button', { type: 'button', textContent: '−', 'aria-label': 'کاهش' });
+      const incBtn = el('button', { type: 'button', textContent: '+', 'aria-label': 'افزایش' });
+      const delBtn = el('button', { type: 'button', className: 'cartdel', textContent: '×', 'aria-label': 'حذف' });
+
+      decBtn.onclick = () => {
+        if (item.qty <= 1) cartItems = cartItems.filter((y) => y !== item);
+        else item.qty -= 1;
+        persistCart();
+        renderCart();
+      };
+      incBtn.onclick = () => {
+        if (item.qty >= p.stock) {
+          toast(`موجودی این محصول ${fmtNum(p.stock)} عدد است.`);
+          return;
+        }
+        item.qty += 1;
+        persistCart();
+        renderCart();
+      };
+      delBtn.onclick = () => {
+        cartItems = cartItems.filter((y) => y !== item);
+        persistCart();
+        renderCart();
+      };
+
+      const row = el('div', { className: 'cartrow' }, [
+        el('div', {}, [thumbNode]),
+        el('div', {}, [
+          el('strong', { textContent: p.name }),
+          el('small', { textContent: `${fmt(p.price)} × ${fmtNum(item.qty)}` }),
+          el('div', { className: 'cartqty' }, [decBtn, el('span', { textContent: fmtNum(item.qty) }), incBtn]),
+        ]),
+        delBtn,
+      ]);
+      box.appendChild(row);
+    }
+  }
+
+  $('subtotal').textContent = fmt(total);
+  $('cartCount').textContent = fmtNum(count);
+  $('checkout').disabled = cartItems.length === 0;
+}
+
+function renderCheckoutSummary() {
+  let total = 0;
+  const wrap = $('checkoutSummary');
+  wrap.replaceChildren();
+  wrap.appendChild(el('strong', { textContent: 'خلاصه سفارش', style: 'display:block;margin-bottom:8px;font-size:13px' }));
+  for (const item of cartItems) {
+    const p = products.find((x) => x.id === item.id);
+    if (!p) continue;
+    const line = p.price * item.qty;
+    total += line;
+    wrap.appendChild(
+      el('div', { className: 'recordmeta', style: 'display:flex;justify-content:space-between' }, [
+        el('span', { textContent: `${p.name} × ${fmtNum(item.qty)}` }),
+        el('strong', { textContent: fmt(line) }),
+      ])
+    );
+  }
+  wrap.appendChild(
+    el('div', { style: 'display:flex;justify-content:space-between;border-top:1px solid #ead8d8;margin-top:8px;padding-top:8px' }, [
+      el('span', { textContent: 'مبلغ قابل پرداخت' }),
+      el('strong', { textContent: fmt(total) }),
+    ])
+  );
+}
+
+$('cartOpen').onclick = () => {
+  renderCart();
+  showCartView('cart');
+  $('cart').classList.add('show');
+};
+$('cartClose').onclick = () => $('cart').classList.remove('show');
+$('checkout').onclick = () => {
+  if (!cartItems.length) return toast('سبد خرید خالی است.');
+  $('checkoutFeedback').classList.add('hidden');
+  renderCheckoutSummary();
+  showCartView('checkout');
+};
+$('backToCartBtn').onclick = () => showCartView('cart');
+
+function renderOrderReceipt(order, extraNotice = '', isError = false) {
+  const statusLabels = {
+    pending: 'ثبت‌شده',
+    awaiting_payment: 'در انتظار پرداخت',
+    paid: 'پرداخت موفق',
+    processing: 'در حال آماده‌سازی',
+    shipped: 'ارسال‌شده',
+    cancelled: 'لغو شده',
+    payment_failed: 'پرداخت ناموفق',
+  };
+  const view = $('orderReceiptView');
+  view.replaceChildren();
+  const card = el('div', { className: 'recordcard' }, [
+    el('div', { className: 'recordhead' }, [
+      el('strong', { textContent: `کد سفارش: ${order.orderCode}` }),
+      el('span', { className: `badge ${order.status}`, textContent: statusLabels[order.status] || order.status }),
+    ]),
+    el('div', { className: 'recordmeta', textContent: `مبلغ کل: ${fmt(order.totalAmount)}` }),
+    order.paymentRefId
+      ? el('div', { className: 'recordmeta', textContent: `کد رهگیری پرداخت: ${order.paymentRefId}` })
+      : null,
+  ]);
+  view.appendChild(card);
+
+  if (extraNotice) {
+    view.appendChild(
+      el('div', {
+        className: `formmsg ${isError ? 'error' : 'success'}`,
+        textContent: extraNotice,
+      })
+    );
+  }
+
+  if (order.status === 'awaiting_payment' || order.status === 'pending') {
+    const retryBtn = el('button', {
+      type: 'button',
+      className: 'primary',
+      style: 'width:100%;margin-top:14px',
+      textContent: 'تلاش برای اتصال به درگاه زرین‌پال',
+    });
+    retryBtn.onclick = () => initiateZarinpalPayment(order);
+    view.appendChild(retryBtn);
+  }
+
+  const backShopBtn = el('button', {
+    type: 'button',
+    className: 'secondary',
+    style: 'width:100%;margin-top:10px',
+    textContent: 'بازگشت به فروشگاه',
+  });
+  backShopBtn.onclick = () => {
+    $('cart').classList.remove('show');
+    openShop();
+  };
+  view.appendChild(backShopBtn);
+  showCartView('receipt');
+}
+
+async function initiateZarinpalPayment(order) {
+  try {
+    const payRes = await apiFetch('/api/payment/zarinpal/request', {
+      method: 'POST',
+      body: JSON.stringify({ orderCode: order.orderCode }),
+    });
+    if (payRes.paymentUrl) {
+      window.location.assign(payRes.paymentUrl);
+    }
+  } catch (err) {
+    renderOrderReceipt(order, err.message, true);
+  }
+}
+
+$('checkoutForm').onsubmit = async (e) => {
+  e.preventDefault();
+  const fb = $('checkoutFeedback');
+  fb.classList.add('hidden');
+
+  const payload = {
+    fullName: $('oName').value.trim(),
+    phone: $('oPhone').value.trim(),
+    email: $('oEmail').value.trim(),
+    postalCode: $('oPostal').value.trim(),
+    address: $('oAddress').value.trim(),
+    notes: $('oNotes').value.trim(),
+    items: cartItems.map((x) => ({ productId: x.id, quantity: x.qty })),
+  };
+
+  if (payload.fullName.length < 2) {
+    fb.textContent = 'لطفاً نام و نام خانوادگی را وارد کن.';
+    fb.className = 'formmsg error';
+    return;
+  }
+  if (!payload.phone || payload.phone.length < 10) {
+    fb.textContent = 'لطفاً شماره موبایل معتبر وارد کن.';
+    fb.className = 'formmsg error';
+    return;
+  }
+  if (payload.address.length < 6) {
+    fb.textContent = 'لطفاً آدرس دقیق ارسال را وارد کن.';
+    fb.className = 'formmsg error';
+    return;
+  }
+
+  const btn = $('placeOrderBtn');
+  btn.disabled = true;
+  btn.textContent = 'در حال ثبت سفارش...';
+
+  try {
+    const res = await apiFetch('/api/orders', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+    cartItems = [];
+    persistCart();
+    await loadProducts();
+    renderCart();
+    renderShop();
+    $('checkoutForm').reset();
+
+    if (res.zarinpalConfigured) {
+      await initiateZarinpalPayment(res.order);
+    } else {
+      renderOrderReceipt(
+        res.order,
+        'سفارش شما با موفقیت ثبت شد، اما درگاه پرداخت زرین‌پال (ZARINPAL_MERCHANT_ID) هنوز روی سرور پیکربندی نشده است؛ بنابراین وضعیت سفارش «در انتظار پرداخت» باقی می‌ماند.',
+        true
+      );
+    }
+  } catch (err) {
+    fb.textContent = err.message;
+    fb.className = 'formmsg error';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'ثبت سفارش و پرداخت';
+  }
+};
+
+async function handlePaymentReturn(paymentStatus, orderCode) {
+  try {
+    const res = await apiFetch(`/api/orders/${encodeURIComponent(orderCode)}`);
+    const order = res.order;
+    let msg = '';
+    let isErr = false;
+    if (order.status === 'paid') {
+      msg = 'پرداخت شما توسط درگاه زرین‌پال با موفقیت تأیید شد.';
+    } else if (paymentStatus === 'cancelled' || order.status === 'cancelled') {
+      msg = 'پرداخت توسط کاربر لغو شد و موجودی محصولات بازگردانده شد.';
+      isErr = true;
+    } else {
+      msg = 'تراکنش ناموفق بود یا تأیید نشد.';
+      isErr = true;
+    }
+    await loadProducts();
+    renderShop();
+    renderOrderReceipt(order, msg, isErr);
+    $('cart').classList.add('show');
+  } catch (err) {
+    toast(err.message);
+  }
+}
+
+// --- Contact Form ---
+$('contactForm').onsubmit = async (e) => {
+  e.preventDefault();
+  const fb = $('contactFeedback');
+  fb.classList.add('hidden');
+  const payload = {
+    name: $('cName').value.trim(),
+    contact: $('cContact').value.trim(),
+    subject: $('cSubject').value.trim(),
+    message: $('cMessage').value.trim(),
+  };
+  if (payload.name.length < 2 || payload.contact.length < 5 || payload.message.length < 5) {
+    fb.textContent = 'لطفاً نام، راه ارتباطی معتبر و متن پیام را کامل وارد کن.';
+    fb.className = 'formmsg error';
+    return;
+  }
+  const btn = $('contactSubmit');
+  btn.disabled = true;
+  try {
+    await apiFetch('/api/contact', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+    $('contactForm').reset();
+    fb.textContent = 'پیام شما با موفقیت ثبت شد و در استودیو بررسی می‌شود.';
+    fb.className = 'formmsg success';
+  } catch (err) {
+    fb.textContent = err.message;
+    fb.className = 'formmsg error';
+  } finally {
+    btn.disabled = false;
+  }
+};
+
+// --- Admin Authentication & Dashboard ---
+function updateStats() {
+  $('statProducts').textContent = fmtNum(products.length);
+  $('statImages').textContent = fmtNum(products.filter((p) => Boolean(safeImageUrl(p.image_url))).length);
+  $('statOrders').textContent = fmtNum(adminOrders.length);
+}
+
+function updateAdminUI() {
+  const authed = Boolean(authState.authenticated);
+  const needsSetup = Boolean(authState.needsSetup);
+
+  $('emailFieldWrap').classList.toggle('hidden', authed);
+  $('passwordFieldWrap').classList.toggle('hidden', authed);
+  $('confirmPasswordWrap').classList.toggle('hidden', authed || !needsSetup);
+  $('adminLogin').classList.toggle('hidden', authed || needsSetup);
+  $('adminSetupBtn').classList.toggle('hidden', authed || !needsSetup);
+  $('adminLogout').classList.toggle('hidden', !authed);
+  $('adminTools').classList.toggle('hidden', !authed);
+  $('authError').classList.add('hidden');
+
+  if (authed) {
+    $('cloudStatus').textContent = `نشست مدیر فعال است (${authState.email}). تغییرات بلافاصله در پایگاه‌داده سرور ذخیره می‌شوند.`;
+  } else if (needsSetup) {
+    $('cloudStatus').textContent = 'راه‌اندازی اولیه: هنوز حساب مدیر تعریف نشده است. ایمیل و رمز عبور مدیر را برای اولین بار بساز.';
+  } else {
+    $('cloudStatus').textContent = 'برای دسترسی به مدیریت محصولات، سفارش‌ها و پیام‌ها وارد حساب مدیر شو.';
+  }
+  updateStats();
+}
+
+async function refreshAdminState() {
+  try {
+    authState = await apiFetch('/api/admin/session');
+  } catch {
+    authState = { authenticated: false, email: null, needsSetup: false };
+  }
+  updateAdminUI();
+  if (authState.authenticated) {
+    await Promise.all([loadProducts(), loadAdminOrders(), loadAdminMessages()]);
+    adminRenderProducts();
+    adminRenderOrders();
+    adminRenderMessages();
+    updateStats();
+  }
+}
+
+$('adminOpen').onclick = async () => {
+  showOverlay('admin', '/admin');
+  await refreshAdminState();
+};
+$('adminClose').onclick = () => closeToHome();
+
+$('adminAuthForm').onsubmit = async (e) => {
+  e.preventDefault();
+  const errEl = $('authError');
+  errEl.classList.add('hidden');
+
+  const email = $('adminEmail').value.trim();
+  const password = $('adminPassword').value;
+
+  if (!email || !password) {
+    errEl.textContent = 'ایمیل و رمز عبور را وارد کن.';
+    errEl.classList.remove('hidden');
+    return;
+  }
+
+  try {
+    if (authState.needsSetup) {
+      const confirmPw = $('adminPasswordConfirm').value;
+      if (password !== confirmPw) {
+        errEl.textContent = 'رمز عبور و تکرار آن یکسان نیستند.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      await apiFetch('/api/admin/setup', {
+        method: 'POST',
+        body: JSON.stringify({ email, password }),
+      });
+      toast('حساب مدیر ایجاد و وارد شد');
+    } else {
+      await apiFetch('/api/admin/login', {
+        method: 'POST',
+        body: JSON.stringify({ email, password }),
+      });
+      toast('ورود مدیر با موفقیت انجام شد');
+    }
+    $('adminPassword').value = '';
+    $('adminPasswordConfirm').value = '';
+    await refreshAdminState();
+  } catch (err) {
+    errEl.textContent = err.message;
+    errEl.classList.remove('hidden');
+  }
+};
+
+$('adminLogout').onclick = async () => {
+  try {
+    await apiFetch('/api/admin/logout', { method: 'POST' });
+  } catch {}
+  adminOrders = [];
+  adminMessages = [];
+  authState = { ...authState, authenticated: false, email: null };
+  updateAdminUI();
+  toast('از حساب مدیر خارج شدی');
+};
+
+document.querySelectorAll('.admintab').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const tab = btn.dataset.tab;
+    document.querySelectorAll('.admintab').forEach((b) => b.classList.toggle('active', b === btn));
+    $('tabProducts').classList.toggle('hidden', tab !== 'products');
+    $('tabOrders').classList.toggle('hidden', tab !== 'orders');
+    $('tabMessages').classList.toggle('hidden', tab !== 'messages');
+  });
+});
+
+// --- Admin Products CRUD ---
+function resetProductForm() {
+  editing = null;
+  pendingUploadDataUrl = null;
+  $('productForm').reset();
+  $('pStock').value = '10';
+  $('preview').removeAttribute('src');
+  $('preview').classList.add('hidden');
+  $('saveProduct').textContent = '＋ ذخیره محصول';
+  $('cancelEdit').classList.add('hidden');
+  $('productFormFeedback').classList.add('hidden');
+}
+$('cancelEdit').onclick = resetProductForm;
+
+function editProduct(id) {
+  const p = products.find((item) => item.id === id);
+  if (!p) return;
+  editing = id;
+  pendingUploadDataUrl = null;
+  $('pName').value = p.name;
+  $('pPrice').value = String(p.price);
+  $('pCategory').value = p.category;
+  $('pStock').value = String(p.stock ?? 10);
+  $('pDesc').value = p.description || '';
+  const url = safeImageUrl(p.image_url);
+  if (url) {
+    $('preview').src = url;
+    $('preview').classList.remove('hidden');
+  } else {
+    $('preview').removeAttribute('src');
+    $('preview').classList.add('hidden');
+  }
+  $('saveProduct').textContent = 'ذخیره تغییرات';
+  $('cancelEdit').classList.remove('hidden');
+  $('pName').focus();
+}
+
+async function compressImage(file) {
+  if (!file.type.startsWith('image/')) throw new Error('لطفاً یک فایل تصویری معتبر انتخاب کن.');
+  if (file.size > 15 * 1024 * 1024) throw new Error('حجم عکس باید کمتر از ۱۵ مگابایت باشد.');
+  const objUrl = URL.createObjectURL(file);
+  try {
+    const img = new Image();
+    img.src = objUrl;
+    await img.decode();
+    const scale = Math.min(1, 1400 / Math.max(img.width, img.height));
+    const c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(img.width * scale));
+    c.height = Math.max(1, Math.round(img.height * scale));
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', 0.85);
+  } finally {
+    URL.revokeObjectURL(objUrl);
+  }
+}
+
+$('pImage').onchange = async (e) => {
+  const f = e.target.files?.[0];
+  if (!f) return;
+  try {
+    pendingUploadDataUrl = await compressImage(f);
+    $('preview').src = pendingUploadDataUrl;
+    $('preview').classList.remove('hidden');
+    toast('تصویر آماده بارگذاری است');
+  } catch (err) {
+    toast(err.message);
+    e.target.value = '';
+  }
+};
+
+$('productForm').onsubmit = async (e) => {
+  e.preventDefault();
+  const fb = $('productFormFeedback');
+  fb.classList.add('hidden');
+
+  if (!authState.authenticated) {
+    toast('ابتدا وارد حساب مدیر شو.');
+    return;
+  }
+
+  const name = $('pName').value.trim();
+  const price = Number($('pPrice').value);
+  const category = $('pCategory').value;
+  const stock = Number($('pStock').value);
+  const description = $('pDesc').value.trim();
+
+  if (name.length < 2 || !Number.isFinite(price) || price < 0 || !Number.isFinite(stock) || stock < 0) {
+    fb.textContent = 'نام، قیمت و موجودی معتبر وارد کن.';
+    fb.className = 'formmsg error wide';
+    return;
+  }
+
+  const saveBtn = $('saveProduct');
+  saveBtn.disabled = true;
+
+  try {
+    let uploadedImageUrl = undefined;
+    if (pendingUploadDataUrl) {
+      const up = await apiFetch('/api/upload', {
+        method: 'POST',
+        body: JSON.stringify({ dataUrl: pendingUploadDataUrl }),
+      });
+      uploadedImageUrl = up.imageUrl;
+    }
+
+    const body = { name, price, category, stock, description };
+    if (uploadedImageUrl !== undefined) body.image_url = uploadedImageUrl;
+
+    if (editing) {
+      await apiFetch(`/api/products/${editing}`, {
+        method: 'PUT',
+        body: JSON.stringify(body),
+      });
+      toast('تغییرات محصول ذخیره شد');
+    } else {
+      await apiFetch('/api/products', {
+        method: 'POST',
+        body: JSON.stringify(body),
+      });
+      toast('محصول جدید اضافه شد');
+    }
+
+    resetProductForm();
+    await loadProducts();
+    adminRenderProducts();
+    renderShop();
+    renderCart();
+    rebuildFrames();
+    updateStats();
+  } catch (err) {
+    if (err.status === 401) await refreshAdminState();
+    fb.textContent = err.message;
+    fb.className = 'formmsg error wide';
+  } finally {
+    saveBtn.disabled = false;
+  }
+};
+
+function adminRenderProducts() {
+  const list = $('adminList');
+  list.replaceChildren();
+  for (const p of products) {
+    const url = safeImageUrl(p.image_url);
+    const thumb = url ? el('img', { src: url, alt: p.name }) : el('span', { textContent: '◇' });
+    const editBtn = el('button', { type: 'button', className: 'edit', textContent: 'ویرایش' });
+    const delBtn = el('button', { type: 'button', className: 'remove danger', textContent: 'حذف' });
+
+    editBtn.onclick = () => editProduct(p.id);
+    delBtn.onclick = async () => {
+      const ok = await askConfirm('حذف محصول', `آیا از حذف «${p.name}» مطمئن هستی؟`);
+      if (!ok) return;
+      try {
+        await apiFetch(`/api/products/${p.id}`, { method: 'DELETE' });
+        await loadProducts();
+        adminRenderProducts();
+        renderShop();
+        renderCart();
+        rebuildFrames();
+        updateStats();
+        toast('محصول حذف شد');
+      } catch (err) {
+        if (err.status === 401) await refreshAdminState();
+        toast(err.message);
+      }
+    };
+
+    const row = el('div', { className: 'adminrow' }, [
+      el('div', {}, [thumb]),
+      el('div', {}, [
+        el('strong', { textContent: p.name }),
+        el('small', { textContent: `${fmt(p.price)} · ${p.category} · موجودی: ${fmtNum(p.stock)}` }),
+      ]),
+      el('div', { className: 'adminrow-actions' }, [editBtn, delBtn]),
+    ]);
+    list.appendChild(row);
+  }
+  updateStats();
+}
+
+// --- Admin Orders & Messages ---
+async function loadAdminOrders() {
+  try {
+    const res = await apiFetch('/api/admin/orders');
+    adminOrders = Array.isArray(res.orders) ? res.orders : [];
+  } catch {
+    adminOrders = [];
+  }
+}
+
+function adminRenderOrders() {
+  const list = $('adminOrdersList');
+  list.replaceChildren();
+  if (!adminOrders.length) {
+    list.appendChild(el('p', { className: 'helpnote', textContent: 'هنوز سفارشی ثبت نشده است.' }));
+    return;
+  }
+
+  const statuses = [
+    ['pending', 'ثبت‌شده'],
+    ['awaiting_payment', 'در انتظار پرداخت'],
+    ['paid', 'پرداخت موفق'],
+    ['processing', 'در حال آماده‌سازی'],
+    ['shipped', 'ارسال‌شده'],
+    ['cancelled', 'لغو شده'],
+    ['payment_failed', 'پرداخت ناموفق'],
+  ];
+
+  for (const o of adminOrders) {
+    const select = el(
+      'select',
+      { style: 'border:1px solid #e2d0d1;border-radius:99px;padding:6px 12px;font-size:11px;background:#fff' },
+      statuses.map(([val, label]) => {
+        const opt = el('option', { value: val, textContent: label });
+        if (o.status === val) opt.selected = true;
+        return opt;
+      })
+    );
+    select.onchange = async () => {
+      try {
+        await apiFetch(`/api/admin/orders/${o.id}`, {
+          method: 'PATCH',
+          body: JSON.stringify({ status: select.value }),
+        });
+        o.status = select.value;
+        await loadProducts();
+        adminRenderProducts();
+        renderShop();
+        toast('وضعیت سفارش به‌روزرسانی شد');
+      } catch (err) {
+        toast(err.message);
+        await loadAdminOrders();
+        adminRenderOrders();
+      }
+    };
+
+    const itemsSummary = (o.items || [])
+      .map((i) => `${i.product_name} (${fmtNum(i.quantity)})`)
+      .join('، ');
+
+    const card = el('div', { className: 'recordcard' }, [
+      el('div', { className: 'recordhead' }, [
+        el('strong', { textContent: `${o.order_code} — ${o.full_name}` }),
+        select,
+      ]),
+      el('div', { className: 'recordmeta', textContent: `مبلغ: ${fmt(o.total_amount)} · موبایل: ${o.phone}` }),
+      el('div', { className: 'recordmeta', textContent: `آدرس: ${o.address}` }),
+      el('div', { className: 'recordmeta', textContent: `اقلام: ${itemsSummary}` }),
+      o.payment_ref_id ? el('div', { className: 'recordmeta', textContent: `کد رهگیری پرداخت: ${o.payment_ref_id}` }) : null,
+    ]);
+    list.appendChild(card);
+  }
+}
+
+async function loadAdminMessages() {
+  try {
+    const res = await apiFetch('/api/admin/messages');
+    adminMessages = Array.isArray(res.messages) ? res.messages : [];
+  } catch {
+    adminMessages = [];
+  }
+}
+
+function adminRenderMessages() {
+  const list = $('adminMessagesList');
+  list.replaceChildren();
+  if (!adminMessages.length) {
+    list.appendChild(el('p', { className: 'helpnote', textContent: 'پیامی ثبت نشده است.' }));
+    return;
+  }
+
+  for (const m of adminMessages) {
+    const statusSelect = el(
+      'select',
+      { style: 'border:1px solid #e2d0d1;border-radius:99px;padding:6px 12px;font-size:11px;background:#fff' },
+      [
+        ['new', 'جدید'],
+        ['read', 'خوانده‌شده'],
+        ['replied', 'پاسخ‌داده‌شده'],
+      ].map(([val, label]) => {
+        const opt = el('option', { value: val, textContent: label });
+        if (m.status === val) opt.selected = true;
+        return opt;
+      })
+    );
+    statusSelect.onchange = async () => {
+      try {
+        await apiFetch(`/api/admin/messages/${m.id}`, {
+          method: 'PATCH',
+          body: JSON.stringify({ status: statusSelect.value }),
+        });
+        m.status = statusSelect.value;
+        toast('وضعیت پیام ذخیره شد');
+      } catch (err) {
+        toast(err.message);
+      }
+    };
+
+    const card = el('div', { className: 'recordcard' }, [
+      el('div', { className: 'recordhead' }, [
+        el('strong', { textContent: `${m.name} (${m.contact})` }),
+        statusSelect,
+      ]),
+      m.subject ? el('div', { className: 'recordmeta', textContent: `موضوع: ${m.subject}` }) : null,
+      el('div', { className: 'recordmeta', textContent: m.message }),
+    ]);
+    list.appendChild(card);
+  }
+}
+
+// --- Three.js 3D Gallery (Graceful Fallback + Resource Disposal) ---
+let rebuildFrames = () => {};
+
+function initThreeGallery() {
+  const canvas = $('scene');
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
+  } catch (err) {
+    console.warn('WebGL unavailable; 3D gallery stage uses CSS backdrop fallback.', err);
+    return;
+  }
+
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.28;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color('#302137');
+  scene.fog = new THREE.FogExp2('#302137', 0.026);
+  const camera = new THREE.PerspectiveCamera(innerWidth < 700 ? 62 : 49, innerWidth / innerHeight, 0.1, 100);
+  const world = new THREE.Group();
+  scene.add(world);
+
+  scene.add(new THREE.HemisphereLight(0xffeaf0, 0x38243c, 1.5));
+  scene.add(new THREE.AmbientLight(0xffd9c4, 0.65));
+  const key = new THREE.PointLight(0xffd9a6, 85, 38);
+  key.position.set(0, 7, 1);
+  scene.add(key);
+  const roseLight = new THREE.PointLight(0xeaa4c7, 65, 30);
+  roseLight.position.set(-7, 4, -4);
+  scene.add(roseLight);
+  const pearlLight = new THREE.PointLight(0xfff0d0, 55, 26);
+  pearlLight.position.set(7, 4, 3);
+  scene.add(pearlLight);
+
+  const standard = (color, metalness = 0.1, roughness = 0.3, extra = {}) =>
+    new THREE.MeshStandardMaterial({ color, metalness, roughness, ...extra });
+
+  const floor = new THREE.Mesh(new THREE.CircleGeometry(18, 128), standard('#6b4c65', 0.42, 0.22));
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.y = -0.12;
+  world.add(floor);
+
+  const floorGlow = new THREE.Mesh(
+    new THREE.CircleGeometry(11, 96),
+    new THREE.MeshBasicMaterial({ color: '#a9798f', transparent: true, opacity: 0.12 })
+  );
+  floorGlow.rotation.x = -Math.PI / 2;
+  floorGlow.position.y = -0.105;
+  world.add(floorGlow);
+
+  const shell = new THREE.Mesh(
+    new THREE.CylinderGeometry(16, 16, 6.8, 128, 1, true),
+    standard('#594052', 0.12, 0.42, { side: THREE.BackSide })
+  );
+  shell.position.y = 3.25;
+  world.add(shell);
+
+  const innerWall = new THREE.Mesh(
+    new THREE.CylinderGeometry(11.6, 11.6, 6.8, 128, 1, true),
+    standard('#76546b', 0.15, 0.42, { side: THREE.BackSide })
+  );
+  innerWall.position.y = 3.25;
+  world.add(innerWall);
+
+  for (let i = 0; i < 3; i++) {
+    const ring = new THREE.Mesh(
+      new THREE.TorusGeometry(5.2 + i * 1.35, 0.035, 8, 140),
+      new THREE.MeshStandardMaterial({
+        color: i === 1 ? '#f6d69a' : '#dca9bd',
+        metalness: 0.75,
+        roughness: 0.2,
+        emissive: i === 1 ? '#a16d3e' : '#8b506b',
+        emissiveIntensity: 0.55,
+      })
+    );
+    ring.rotation.x = Math.PI / 2;
+    ring.position.y = 6.15 - i * 0.12;
+    world.add(ring);
+  }
+
+  for (let i = 0; i < 12; i++) {
+    const a = (i * Math.PI) / 6;
+    const spot = new THREE.SpotLight(0xffe2b2, 24, 17, Math.PI / 7, 0.65, 1.3);
+    spot.position.set(Math.sin(a) * 8, 6.1, Math.cos(a) * 8);
+    spot.target.position.set(Math.sin(a) * 12, 2.4, Math.cos(a) * 12);
+    scene.add(spot, spot.target);
+    const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.075, 12, 12), new THREE.MeshBasicMaterial({ color: '#ffe8bd' }));
+    bulb.position.copy(spot.position);
+    world.add(bulb);
+  }
+
+  let frames = [];
+  const texLoader = new THREE.TextureLoader();
+
+  function addPlaceholderTexture(group, w, h) {
+    const c = document.createElement('canvas');
+    c.width = 512;
+    c.height = 640;
+    const x = c.getContext('2d');
+    const grad = x.createLinearGradient(0, 0, 512, 640);
+    grad.addColorStop(0, '#fff4e8');
+    grad.addColorStop(1, '#ead2da');
+    x.fillStyle = grad;
+    x.fillRect(0, 0, 512, 640);
+    x.fillStyle = '#77516d';
+    x.textAlign = 'center';
+    x.font = '30px serif';
+    x.fillText('SARA GALLERY', 256, 300);
+    x.font = '22px sans-serif';
+    x.fillText('Add your photo in Studio', 256, 345);
+    const t = new THREE.CanvasTexture(c);
+    const photo = new THREE.Mesh(new THREE.PlaneGeometry(w - 0.12, h - 0.12), new THREE.MeshBasicMaterial({ map: t }));
+    photo.position.z = 0.135;
+    group.add(photo);
+  }
+
+  function addFrame(p, side, angle) {
+    const radius = side === 'outer' ? 15.88 : 11.48;
+    const g = new THREE.Group();
+    g.position.set(Math.sin(angle) * radius, 2.85, Math.cos(angle) * radius);
+    g.rotation.y = angle + (side === 'outer' ? Math.PI : 0);
+    const w = 1.65;
+    const h = 2.08;
+
+    const shadow = new THREE.Mesh(
+      new THREE.BoxGeometry(w + 0.35, h + 0.35, 0.16),
+      new THREE.MeshStandardMaterial({ color: '#1e1321', roughness: 0.5 })
+    );
+    shadow.position.z = -0.12;
+    g.add(shadow);
+
+    const gold = new THREE.Mesh(new THREE.BoxGeometry(w + 0.2, h + 0.2, 0.13), standard('#d8b56e', 0.82, 0.19));
+    g.add(gold);
+
+    const rim = new THREE.Mesh(new THREE.BoxGeometry(w + 0.08, h + 0.08, 0.08), standard('#f7e5b7', 0.75, 0.16));
+    rim.position.z = 0.075;
+    g.add(rim);
+
+    const mat = new THREE.Mesh(
+      new THREE.PlaneGeometry(w, h),
+      new THREE.MeshPhysicalMaterial({ color: '#fff2e8', metalness: 0.08, roughness: 0.18, clearcoat: 1, clearcoatRoughness: 0.1 })
+    );
+    mat.position.z = 0.12;
+    g.add(mat);
+
+    const imgUrl = safeImageUrl(p.image_url);
+    if (imgUrl) {
+      texLoader.load(
+        imgUrl,
+        (t) => {
+          if (!g.parent) {
+            t.dispose();
+            return;
+          }
+          t.colorSpace = THREE.SRGBColorSpace;
+          t.anisotropy = renderer.capabilities.getMaxAnisotropy();
+          const photo = new THREE.Mesh(
+            new THREE.PlaneGeometry(w - 0.12, h - 0.12),
+            new THREE.MeshBasicMaterial({ map: t })
+          );
+          photo.position.z = 0.135;
+          g.add(photo);
+        },
+        undefined,
+        () => {
+          if (g.parent) addPlaceholderTexture(g, w, h);
+        }
+      );
+    } else {
+      addPlaceholderTexture(g, w, h);
+    }
+
+    for (const sx of [-1, 1]) {
+      for (const sy of [-1, 1]) {
+        const stud = new THREE.Mesh(new THREE.SphereGeometry(0.045, 12, 12), standard('#ffe2a2', 0.85, 0.16));
+        stud.position.set(sx * (w / 2 + 0.065), sy * (h / 2 + 0.065), 0.12);
+        g.add(stud);
+      }
+    }
+
+    frames.push({ group: g, product: p });
+    world.add(g);
+  }
+
+  function disposeGroup(group) {
+    group.traverse((obj) => {
+      if (obj.geometry) obj.geometry.dispose();
+      if (obj.material) {
+        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+        for (const m of mats) {
+          if (m.map) m.map.dispose();
+          m.dispose();
+        }
+      }
+    });
+  }
+
+  rebuildFrames = () => {
+    for (const f of frames) {
+      world.remove(f.group);
+      disposeGroup(f.group);
+    }
+    frames = [];
+    if (!products.length) return;
+    const n = Math.max(products.length, 10);
+    products.forEach((p, i) => {
+      const a = (i * 2 * Math.PI) / n;
+      addFrame(p, 'outer', a);
+      addFrame(p, 'inner', a + Math.PI / n);
+    });
+  };
+
+  let theta = 0.18;
+  let target = 0.18;
+  let drag = null;
+  const r = 16.2;
+  const cameraTarget = new THREE.Vector3();
+
+  camera.position.set(r * Math.sin(theta), 2.6, r * Math.cos(theta));
+  camera.lookAt(0, 2.7, 0);
+
+  function resize() {
+    renderer.setSize(innerWidth, innerHeight, false);
+    camera.aspect = innerWidth / innerHeight;
+    camera.fov = innerWidth < 700 ? 62 : 49;
+    camera.updateProjectionMatrix();
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  $('prev').onclick = () => { target -= 0.24; };
+  $('next').onclick = () => { target += 0.24; };
+  canvas.addEventListener('wheel', (e) => { target += e.deltaY * 0.0011; }, { passive: true });
+  canvas.addEventListener('pointerdown', (e) => {
+    drag = { x: e.clientX, last: e.clientX, moved: false };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    const dx = e.clientX - drag.last;
+    if (Math.abs(e.clientX - drag.x) > 5) drag.moved = true;
+    if (drag.moved) target += dx * 0.004;
+    drag.last = e.clientX;
+  });
+  canvas.addEventListener('pointerup', (e) => {
+    if (!drag) return;
+    if (!drag.moved) {
+      const mouse = new THREE.Vector2((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+      const ray = new THREE.Raycaster();
+      ray.setFromCamera(mouse, camera);
+      const hits = ray.intersectObjects(frames.map((f) => f.group), true);
+      if (hits.length) {
+        let obj = hits[0].object;
+        while (obj && !frames.some((f) => f.group === obj)) obj = obj.parent;
+        const found = frames.find((f) => f.group === obj);
+        if (found) openDetail(found.product.id);
+      }
+    }
+    drag = null;
+  });
+
+  function animate() {
+    requestAnimationFrame(animate);
+    theta += (target - theta) * 0.035;
+    cameraTarget.set(r * Math.sin(theta), 2.6 + Math.sin(Date.now() * 0.0006) * 0.05, r * Math.cos(theta));
+    camera.position.lerp(cameraTarget, 0.035);
+    camera.lookAt(0, 2.7, 0);
+    world.rotation.y += 0.00012;
+    renderer.render(scene, camera);
+  }
+  animate();
+}
+
+// --- Boot Sequence ---
+loadCartFromStorage();
+initThreeGallery();
+await Promise.all([
+  loadProducts().then(() => {
+    renderShop();
+    renderCart();
+    rebuildFrames();
+    updateStats();
+  }),
+  applyRouteFromLocation(),
+]);
+</script>
+</body>
+</html>
